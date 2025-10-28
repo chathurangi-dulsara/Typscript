@@ -41,11 +41,18 @@ const a = testArr.filter((v: string | number): boolean => {
 });
 console.log(a); // Output: [2, 3]
 
-const b = testArr.map((v: string | number): number => {
-    if (typeof v === "number") {
-        return v;
-        
-    }
-    return 0;
-});
-console.log(b); 
+const testArr2 = [1, "a", 3, "b"];
+
+const b = testArr2.map((v: string | number): number => (typeof v === 'number' && v > 2 ? v : 0));
+
+console.log(b); // [1, 0, 3, 0]
+
+const users = [
+  { name: "Alice", age: 20 },
+  { name: "Bob", age: 25 },
+];
+
+const names = users.map((user): string => {
+     return user.name;
+}) ;
+console.log(names); 
