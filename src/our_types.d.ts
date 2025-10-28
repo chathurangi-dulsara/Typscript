@@ -4,3 +4,6 @@ export type TUSER = {
     email: string;
     isActive: boolean;
 };
+
+
+export type TArray = (number | string)[];
